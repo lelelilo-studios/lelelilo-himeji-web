@@ -1,9 +1,9 @@
-import { Hands } from './hands.js?v=c17ac87';
-import { Plan } from './plan.js?v=c17ac87';
-import { Sound } from './sound.js?v=c17ac87';
-import { Pieces } from './mason.js?v=c17ac87';
-import { phoneSide } from './mobile.js?v=c17ac87';
-const BUILD = 'c17ac87';
+import { Hands } from './hands.js?v=22aea1f';
+import { Plan } from './plan.js?v=22aea1f';
+import { Sound } from './sound.js?v=22aea1f';
+import { Pieces } from './mason.js?v=22aea1f';
+import { phoneSide } from './mobile.js?v=22aea1f';
+const BUILD = '22aea1f';
 const PACKS = 'yes' === 'yes';
 window.__lelelilo_build = BUILD;
 const $ = id => document.getElementById(id);

@@ -77,7 +77,7 @@ if (!worker) { this.way = 'page'; return; }
 const of = count || yards(phone);
 try {
 for (let me = 0; me < of; me++) {
-const one = new Worker(new URL('./mason.js?v=c17ac87', import.meta.url), { type: 'module', name: `mason ${me + 1}` });
+const one = new Worker(new URL('./mason.js?v=22aea1f', import.meta.url), { type: 'module', name: `mason ${me + 1}` });
 one.onmessage = ({ data }) => {
 if (data.made) this.land(me, data.made);
 else if (data.failed) this.gone(me, data.failed);

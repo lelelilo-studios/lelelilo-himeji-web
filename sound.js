@@ -19,7 +19,7 @@ if (this.context) { if (this.on && this.context.state !== 'running') this.contex
 if (!this.on) return;
 try {
 this.context = new AudioContext({ sampleRate: RATE, latencyHint: 'interactive' });
-await this.context.audioWorklet.addModule('ear.js?v=c17ac87');
+await this.context.audioWorklet.addModule('ear.js?v=22aea1f');
 const ear = new AudioWorkletNode(this.context, 'ear', { outputChannelCount: [2] });
 this.volume = this.context.createGain();
 ear.connect(this.volume).connect(this.context.destination);

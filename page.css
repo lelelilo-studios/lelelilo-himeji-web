@@ -1,4 +1,4 @@
-@font-face { font-family: Mincho; src: url(mincho.woff2?v=c17ac87) format('woff2'); font-display: block; }
+@font-face { font-family: Mincho; src: url(mincho.woff2?v=22aea1f) format('woff2'); font-display: block; }
 :root {
 --plaster: #f2efe7; --shade: #e3dfd3; --board: #faf8f2; --tile: #3c4146; --worn: #6f7475; --line: #a9a9a2; --seal: #b03a2b;
 --top: max(12px, env(safe-area-inset-top)); --right: max(12px, env(safe-area-inset-right));
